@@ -3,5 +3,5 @@
 ## KDS Modding Wiki
 
 
- ### [Home Page](https://github.com/KL-Corporation/Koponen-Dating-Simulator-Releases/wiki)
+ ### [Home Page](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki)
 <br />
