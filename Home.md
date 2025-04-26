@@ -1,5 +1,5 @@
 # KDS Modding Wiki
-<img src="https://raw.githubusercontent.com/KL-Corporation/Koponen-Dating-Simulator/refs/heads/edge/Assets/Textures/Branding/External/bannerV2.png" align="right" height="256px"/>
+<img src="https://raw.githubusercontent.com/KL-Corporation/Koponen-Dating-Simulator/refs/heads/edge/Assets/Textures/Branding/External/bannerV2.png" align="right" height="128px"/>
 
 Welcome to the KDS Modding Wiki! We hope you find this information helpful to create your very own mods for Koponen Dating Simulator. If you encounter any issues, you can freely ask any questions regarding modding on our [discussions page](https://github.com/KL-Corporation/Koponen-Dating-Simulator/discussions/categories/q-a).
 
