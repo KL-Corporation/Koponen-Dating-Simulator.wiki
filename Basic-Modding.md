@@ -1,0 +1,44 @@
+# Getting Started
+
+## Installing Tools
+TODO
+
+# Creating Your Level
+## Level Builder basics
+TODO
+
+## Unit Properties
+TODO
+
+# Bundling Your Mod for Publishing
+
+## Level Builder files
+TODO
+
+## LevelProp
+TODO
+
+### Mission IDs
+Determines what missions to use. We recommend leaving this empty, by default `preset_default` is used. Although there are no limitations on what mission ids you can use, we strongly recommend on sticking to `preset_default` or `preset_killEnemies` when making a campaign level.
+
+Here are all of the mission ids that can be used in levelprop (list might not be exhaustive):
+```
+preset_default: Creates a mission to reach the level exit.
+preset_killEnemies: Creates a mission to kill all of the enemies in the level.
+preset_tutorial: The default tutorial (walk, use inventory, drop iPuhelin)
+
+campaign_tutorial: Campaign level 1 missions (preset tutorial with locked door and red key)
+campaign_legacy1: Campaign legacy level 1 missions (Many bring item tasks for Koponen)
+
+story_1, story_2, story_3, ...: Story mode missions. These are very likely not useful as they are hyper specific to the KDS story.
+```
+
+## CampaignProp (optional)
+TODO
+
+## Level Music
+TODO
+If you're also targeting older versions of KDS that did not support the `music.opus` format, you can include both formats in your map directory. KDS will pick `.opus` if both formats are available.
+
+## Preview Image
+TODO
