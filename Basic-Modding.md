@@ -1,7 +1,14 @@
 # Getting Started
 
 ## Installing Tools
-TODO
+KDS map mods are built using KDS Level Builder. You can download it [here](https://nalstudio.github.io/NLauncher/store/kds-level-builder) or build it from [source](https://github.com/KL-Corporation/Koponen-Dating-Simulator). We will be providing instructions on how to install using NLauncher.
+
+Once you navigate to the NLauncher website
+1. Press `Install`
+2. Choose `Manual Install`
+![image](https://github.com/user-attachments/assets/91e6ccd2-8e0a-4a68-8c5d-9a5d69fd10c3)
+
+TODO: WARNING
 
 # Creating Your Level
 ## Level Builder basics
