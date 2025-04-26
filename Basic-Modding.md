@@ -39,9 +39,9 @@ story_1, story_2, story_3, ...: Story mode missions. These are very likely not u
 ## CampaignProp (optional)
 TODO
 
-## Level Music
+## Level Music (optional)
 TODO
 If you're also targeting older versions of KDS that did not support the `music.opus` format, you can include both formats in your map directory. KDS will pick `.opus` if both formats are available.
 
-## Preview Image
+## Preview Image (optional)
 TODO
