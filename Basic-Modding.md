@@ -11,7 +11,7 @@ TODO
 TODO
 
 ## Testing Your Map
-You might want to test your map during development. To do this, you must import your map into KDS. You can make your map importable by following [the bundling instructions](#bundling-your-mod-for-publishing) after which you can [import your custom map into KDS](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki/Importing-Custom-Maps). You can run KDS and the level builder simultaneously. Reloading the level builder's changes is as simple as returning to the main menu and loading the map again.
+You might want to test your map during development. To do this, you must import your map into KDS. You can make your map importable by following [the bundling instructions](#bundling-your-mod-for-publishing) after which you can [import your custom map into KDS](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki/Importing-Custom-Maps). You can run KDS and the level builder simultaneously. Reloading the level builder's changes is as simple as returning to the main menu and loading the map again. Remember that only the changes that have been saved will be visible in KDS.
 
 # Bundling Your Mod for Publishing
 
