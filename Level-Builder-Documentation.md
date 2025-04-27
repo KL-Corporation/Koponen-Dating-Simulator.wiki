@@ -12,7 +12,7 @@
 
 # Editor Features
 ### Resizing The Map
-You can resize the map by pressing `R` and setting the new size. The map is extended/truncated towards the bottom-right. \
+You can resize the map by pressing `R` and setting the new size. The map is either extended towards or truncated from the bottom-right. \
 If you want to resize towards the top-left, use the `insert` and `purge` [commands](#console) instead.
 
 # Console
