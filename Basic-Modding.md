@@ -1,7 +1,7 @@
 # Getting Started
 
 ## Installing Tools
-KDS map mods are built using KDS Level Builder. You can download through [NLauncher](https://nalstudio.github.io/NLauncher/store/kds-level-builder) or build it from [source](https://github.com/KL-Corporation/Koponen-Dating-Simulator).
+KDS map mods are built using KDS Level Builder. You can download it through NLauncher or build from source.
 
 <details>
 <summary><b>Install Through NLauncher</b></summary>
@@ -35,7 +35,7 @@ TODO
 
 
 ### Creating a new map
-When starting the level builder, you will be presented with the [main menu](#lb-menu-main). Press 1. `New Map` to create a new level. You will be asked to set the initial map size. This must be in the format `<width>,<height>`. Let's set this as `250,100`. _Don't worry, this can be changed later._
+When starting the level builder, you will be presented with the [main menu](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki/Level-Builder-Documentation#main-menu). Press 1. `New Map` to create a new level. You will be asked to set the initial map size. This must be in the format `<width>,<height>`. Let's set this as `250,100`. _Don't worry, this can be changed later._
 
 ![image](https://github.com/user-attachments/assets/cedeebd4-4821-4320-934c-8197f8860dbe)
 
@@ -47,6 +47,21 @@ Once you've created your map, press `CTRL + S` to save it. Choose/Create an empt
 </details>
 
 ### Painting tiles
+To start painting, press `E`. This will open the material menu. The material menu contains all of the tiles, items and entities that are discovered in your current KDS build. To make custom tiles/items, refer to the [Advanced Modding Documentation](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki/Advanced-Modding).
+
+Choose a tile from the material menu and start painting! To paint, hold down left click and drag your cursor over tiles. To erase, hold down right click instead. You can scroll to move your camera vertically and if you hold `SHIFT` while scrolling, the camera will move horizontally instead. To zoom, hold `CTRL` while scrolling.
+
+<details>
+<summary>Example</summary>
+
+| ![image](https://github.com/user-attachments/assets/b297dc15-68c4-404f-b919-096da3e4f4a3) | ![image](https://github.com/user-attachments/assets/4cc01fe1-633e-4ec7-951e-d4449d038eee) |
+| --- | --- |
+
+</details>
+
+> [!TIP]
+> Press `H` and scroll up to view all of KDS Level Builder's key bindings. \
+> The commands `Get Serial` and `Change Brush Size` are especially useful.
 
 ## Unit Properties
 TODO
