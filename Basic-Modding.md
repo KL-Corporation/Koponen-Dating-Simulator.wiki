@@ -34,7 +34,7 @@ TODO
 ## Level Builder Basics
 
 ### Creating a new map
-When starting the level builder, you will be presented with the [main menu](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki/Level-Builder-Documentation#main-menu). Press 1. `New Map` to create a new level. You will be asked to set the initial map size. This must be in the format `<width>,<height>`. Let's set this as `250,100`. _Don't worry, this can be changed later._
+When starting the level builder, you will be presented with the [main menu](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki/Level-Builder-Documentation#main-menu). Press 1. `New Map` to create a new level. You will be asked to set the initial map size. This must be in the format `<width>,<height>`. Let's set this as `250,100`. _Don't worry, [this can be changed later](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki/Level-Builder-Documentation#resizing-the-map)._
 
 ![image](https://github.com/user-attachments/assets/cedeebd4-4821-4320-934c-8197f8860dbe)
 
@@ -115,6 +115,18 @@ TODO
 ### Other Properties
 TODO
 
+### Saving Properties
+Are you ready to save your work? You can do so by pressing `CTRL + S`. When saving properties for the first time, the level builder will ask you to create a properties file. Press `Yes`, this will create a `properties.kdf` file in the same directory your `level.dat` is located. All of the unit property data will be written to this file from now on.
+
+<details>
+<summary>Example</summary>
+
+![image](https://github.com/user-attachments/assets/0a46b930-a167-4cc9-b6c4-497f44cc9b06)
+</details>
+
+> [!CAUTION]
+> If you do not to make a properties file, 
+> you will lose all of your level's unit properties when you close the level builder.
 
 ## Designing engaging levels
 
