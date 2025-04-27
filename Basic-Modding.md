@@ -104,7 +104,7 @@ Once you know which cell is the unit's origin cell, move your cursor on that cel
 
 </details>
 
-Now our enemy is facing the door; ready to plant a mag full of rounds into the player as soon as they open the door.
+Now our enemy is facing the door; ready to plant a mag full of rounds into the player as soon as they open it.
 
 > [!TIP]
 > You can remove the direction property by setting its value back to empty.
