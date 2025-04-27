@@ -1,14 +1,24 @@
 # Getting Started
 
 ## Installing Tools
-KDS map mods are built using KDS Level Builder. You can download it [here](https://nalstudio.github.io/NLauncher/store/kds-level-builder) or build it from [source](https://github.com/KL-Corporation/Koponen-Dating-Simulator). We will be providing instructions on how to install using NLauncher.
+KDS map mods are built using KDS Level Builder. You can download through [NLauncher](https://nalstudio.github.io/NLauncher/store/kds-level-builder) or build it from [source](https://github.com/KL-Corporation/Koponen-Dating-Simulator). We will be providing instructions on how to install using NLauncher.
 
-Once you navigate to the NLauncher website
+Once you have navigated to the [KDS Level Builder store page](https://nalstudio.github.io/NLauncher/store/kds-level-builder):
 1. Press `Install`
 2. Choose `Manual Install`
-![image](https://github.com/user-attachments/assets/91e6ccd2-8e0a-4a68-8c5d-9a5d69fd10c3)
+3. You will see a warning, press `I Know What I'm Doing!`:
 
-TODO: WARNING
+| ![image](https://github.com/user-attachments/assets/7da16d5a-5c56-4208-a264-1e73cd308849) | ![image](https://github.com/user-attachments/assets/3e7a71b3-91bd-4915-b167-f35224b6bfac) |
+| --- | --- |
+
+Your browser should start downloading a `LevelBuilder.zip` file. Once downloaded, extract it using your preferred extractor (7-Zip, WinRAR, Windows Explorer). You can now navigate to the extracted directory and run `LevelBuilder.exe`.
+
+![image](https://github.com/user-attachments/assets/95f26f85-217b-48cf-9a8c-ed4fce3a4be0)
+
+The Level Builder executable is not signed and thus might trigger the Windows Defender or some other 3rd party antivirus software. If the Windows Defender popup is shown, you can press 1. `More info` and 2. `Run anyway`:
+
+| <img height="320px" src="https://github.com/user-attachments/assets/567c2565-e175-4497-b4bf-7761ab9f9dda" /> | <img height="320px" src="https://github.com/user-attachments/assets/8454a950-4297-44d5-ba7e-d60d5beb5cd1" /> |
+| --- | --- |
 
 # Creating Your Level
 ## Level Builder basics
