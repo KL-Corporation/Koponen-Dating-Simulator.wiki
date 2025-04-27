@@ -22,7 +22,13 @@ The Level Builder executable is not signed and thus might trigger the Windows De
 
 # Creating Your Level
 ## Level Builder basics
-TODO
+When starting the level builder, you will be presented with the [menu](#main-menu).
+
+### Main Menu
+![image](https://github.com/user-attachments/assets/f7786833-f45b-41e7-89f1-128063e16731)
+
+### Generate
+![image](https://github.com/user-attachments/assets/278f3a1c-abc4-469a-b57b-4a91df183120)
 
 ## Unit Properties
 TODO
