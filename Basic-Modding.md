@@ -33,7 +33,6 @@ TODO
 
 ## Level Builder Basics
 
-
 ### Creating a new map
 When starting the level builder, you will be presented with the [main menu](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki/Level-Builder-Documentation#main-menu). Press 1. `New Map` to create a new level. You will be asked to set the initial map size. This must be in the format `<width>,<height>`. Let's set this as `250,100`. _Don't worry, this can be changed later._
 
@@ -54,7 +53,7 @@ Choose a tile from the material menu and start painting! To paint, hold down lef
 <details>
 <summary>Example</summary>
 
-| ![image](https://github.com/user-attachments/assets/b297dc15-68c4-404f-b919-096da3e4f4a3) | ![image](https://github.com/user-attachments/assets/4cc01fe1-633e-4ec7-951e-d4449d038eee) |
+| ![image](https://github.com/user-attachments/assets/94df97fd-d474-4354-9765-829106a65cdd) | ![image](https://github.com/user-attachments/assets/571b10ea-9bfa-4dcc-9026-3bad8ebe5f66) |
 | --- | --- |
 
 </details>
@@ -64,6 +63,69 @@ Choose a tile from the material menu and start painting! To paint, hold down lef
 > The commands `Get Serial` and `Change Brush Size` are especially useful.
 
 ## Unit Properties
+I've gone ahead and created an example map. Although it looks good in the editor, there are some glaring issues that might or might not be obvious.
+<details>
+<summary><h4>Example Map</h4></summary>
+
+![image](https://github.com/user-attachments/assets/f25a8bbe-f2a4-4a1d-8791-f984c43a4c77)
+</details>
+
+### Rotating Enemies
+
+As you can see in the [example map](#example-map), our enemy is facing towards a wall.
+The enemy thus won't see the player entering its hut before being brutally murdered.
+
+We can fix this using Koponen Engine™'s properties feature.
+Properties are flags that can be targeted to all units of a specific type in a given cell.
+In this example, we will be targeting all units of the type enemy and setting their `direction` flag to `true`.
+This flips the enemy so that it's facing the door instead.
+
+To set the property, we must first locate the origin cell of our enemy. For most tiles, items and entities the origin cell is the located at the bottom-left cell of their bounding box, although doors are a notable exception with them using the topmost tile instead.
+
+> [!TIP]
+> If you're unsure where a unit's origin tile is located, you can try by picking the current unit using middle mouse button. \
+> If the brush picked the correct unit (the preview in the top-right matches the targeted unit),
+> the origin cell is located at the cursor's current tile position.
+
+Once you know which cell is the unit's origin cell, move your cursor on that cell and press `F`. This will open up the property dialog. First, we must enter the property type. This is, as established earlier, `enemy`. Then we must provide the property key we want to set a value for, this was `direction`. To set the value as a boolean, we can write either `true`, `t`, `false` or `f`. Let's write `t` to set the `direction` property as `true`.
+
+<details>
+<summary>Example</summary>
+
+| Before | After |
+| ------ | ----- |
+| ![image](https://github.com/user-attachments/assets/94940d2a-685d-4977-aa79-941ba037a0bd) | ![image](https://github.com/user-attachments/assets/5f1acf05-7be3-4209-9d24-fb20bb711947) |
+
+| Commands |
+| -------- |
+| ![image](https://github.com/user-attachments/assets/d3c63e34-3d38-4cc9-9516-17b62124a130) |
+| ![image](https://github.com/user-attachments/assets/5e31e16f-5d1c-455d-91d8-fbda219cc8db) |
+| ![image](https://github.com/user-attachments/assets/4fe02df3-5a1f-49b6-9efe-e0d2005188af) |
+
+</details>
+
+Now our enemy is facing the door; ready to plant a mag full of rounds into the player as soon as they open the door.
+
+> [!TIP]
+> You can remove the direction property by setting its value back to empty.
+
+### Ignoring Collisions
+TODO
+
+### Other Properties
+TODO
+
+
+## Designing engaging levels
+
+
+### Doors & Keys
+You might have already noticed that our example map has red dashes at the side of the door. This door requires a red key. There are four types of doors in KDS: red, green, blue and brown. The first three require their corresponding-coloured key to be opened while the last one can be opened without any key unless it's locked using [properties](#other-properties).
+
+### Ambiance
+TODO
+
+### Weapons & Ammo
 TODO
 
 ## Testing Your Map
@@ -81,16 +143,14 @@ TODO
 Determines what missions to use. We recommend leaving this empty, as by default `preset_default` is used. Even though there are no limitations on what mission ids you can use, we strongly recommend on sticking to `preset_default` or `preset_killEnemies` when making a campaign level.
 
 Here are all of the mission ids that can be used in levelprop (list might not be exhaustive):
-```
-preset_default: Creates a mission to reach the level exit.
-preset_killEnemies: Creates a mission to kill all of the enemies in the level.
-preset_tutorial: The default tutorial (walk, use inventory, drop iPuhelin)
-
-campaign_tutorial: Campaign level 1 missions (preset tutorial with locked door and red key)
-campaign_legacy1: Campaign legacy level 1 missions (Many bring item tasks for Koponen)
-
-story_1, story_2, story_3, ...: Story mode missions. These are very likely not useful as they are hyper specific to the KDS story.
-```
+| Mission ID           | Description                                                                     |
+| -------------------- | ------------------------                                                        |
+| `preset_default`     | Creates a mission to reach the level exit.                                      |
+| `preset_killEnemies` | Creates a mission to kill all of the enemies in the level.                      |
+| `preset_tutorial`    | The default tutorial (walk, use inventory, drop iPuhelin)                       |
+| `campaign_tutorial`  | Campaign level 1 missions (preset tutorial with locked door and red key)        |
+| `campaign_legacy1`   | Campaign legacy level 1 (level 15) missions (many bring item tasks for Koponen) |
+| `story_1`, `story_2`, ... | Story mode missions. These are very likely not useful as they are hyper specific to the KDS story. |
 
 ## CampaignProp (optional)
 TODO
