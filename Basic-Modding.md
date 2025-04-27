@@ -78,7 +78,7 @@ TODO
 TODO
 
 ### Mission IDs
-Determines what missions to use. We recommend leaving this empty, by default `preset_default` is used. Although there are no limitations on what mission ids you can use, we strongly recommend on sticking to `preset_default` or `preset_killEnemies` when making a campaign level.
+Determines what missions to use. We recommend leaving this empty, as by default `preset_default` is used. Although there are no limitations on what mission ids you can use, we strongly recommend on sticking to `preset_default` or `preset_killEnemies` when making a campaign level.
 
 Here are all of the mission ids that can be used in levelprop (list might not be exhaustive):
 ```
