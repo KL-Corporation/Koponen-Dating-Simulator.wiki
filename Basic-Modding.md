@@ -80,7 +80,7 @@ Properties are flags that can be targeted to all units of a specific type in a g
 In this example, we will be targeting all units of the type enemy and setting their `direction` flag to `true`.
 This flips the enemy so that it's facing the door instead.
 
-To set the property, we must first locate the origin cell of our enemy. For most tiles, items and entities the origin cell is the located at the bottom-left cell of their bounding box, although doors are a notable exception with them using the topmost tile instead.
+To set the property, we must first locate the origin cell of our enemy. For most tiles, items and entities the origin cell is located at the bottom-left cell of their bounding box, although doors are a notable exception with them using the topmost tile instead.
 
 > [!TIP]
 > If you're unsure where a unit's origin tile is located, you can try by picking the current unit using middle mouse button. \
