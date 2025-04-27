@@ -122,6 +122,8 @@ TODO
 ### Doors & Keys
 You might have already noticed that our example map has red dashes at the side of the door. This door requires a red key. There are four types of doors in KDS: red, green, blue and brown. The first three require their corresponding-coloured key to be opened while the last one can be opened without any key unless it's locked using [properties](#other-properties).
 
+TODO
+
 ### Ambiance
 TODO
 
