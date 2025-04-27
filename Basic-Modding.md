@@ -132,7 +132,7 @@ Are you ready to save your work? You can do so by pressing `CTRL + S`. When savi
 
 
 ### Doors & Keys
-You might have already noticed that our example map has red dashes at the side of the door. This door requires a red key. There are four types of doors in KDS: red, green, blue and brown. The first three require their corresponding-coloured key to be opened while the last one can be opened without any key unless it's locked using [properties](#other-properties).
+You might have already noticed that our example map's door has some red dashes at the side of it. This means that the door requires a red key. There are four types of doors in KDS: red, green, blue and brown. The first three require their corresponding-coloured key to be opened while the last one can be opened without any key unless it's locked using [unit properties](#other-properties).
 
 TODO
 
