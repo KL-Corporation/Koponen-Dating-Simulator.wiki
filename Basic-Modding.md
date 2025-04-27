@@ -1,9 +1,12 @@
 # Getting Started
 
 ## Installing Tools
-KDS map mods are built using KDS Level Builder. You can download through [NLauncher](https://nalstudio.github.io/NLauncher/store/kds-level-builder) or build it from [source](https://github.com/KL-Corporation/Koponen-Dating-Simulator). We will be providing instructions on how to install using NLauncher.
+KDS map mods are built using KDS Level Builder. You can download through [NLauncher](https://nalstudio.github.io/NLauncher/store/kds-level-builder) or build it from [source](https://github.com/KL-Corporation/Koponen-Dating-Simulator).
 
-Once you have navigated to the [KDS Level Builder store page](https://nalstudio.github.io/NLauncher/store/kds-level-builder):
+<details>
+<summary><b>Install Through NLauncher</b></summary>
+
+Navigate to the [KDS Level Builder store page](https://nalstudio.github.io/NLauncher/store/kds-level-builder):
 1. Press `Install`
 2. Choose `Manual Install`
 3. You will see a warning, press `I Know What I'm Doing!`:
@@ -17,18 +20,33 @@ Your browser should start downloading a `LevelBuilder.zip` file. Once downloaded
 
 The Level Builder executable is not signed and thus might trigger the Windows Defender or some other 3rd party antivirus software. If the Windows Defender popup is shown, you can press 1. `More info` and 2. `Run anyway`:
 
-| <img height="320px" src="https://github.com/user-attachments/assets/567c2565-e175-4497-b4bf-7761ab9f9dda" /> | <img height="320px" src="https://github.com/user-attachments/assets/8454a950-4297-44d5-ba7e-d60d5beb5cd1" /> |
+| <img height="300px" src="https://github.com/user-attachments/assets/567c2565-e175-4497-b4bf-7761ab9f9dda" /> | <img height="300px" src="https://github.com/user-attachments/assets/8454a950-4297-44d5-ba7e-d60d5beb5cd1" /> |
 | --- | --- |
+</details>
+<details>
+<summary><b>Build From Source</b></summary>
+
+TODO
+</details>
 
 # Creating Your Level
-## Level Builder basics
-When starting the level builder, you will be presented with the [menu](#main-menu).
 
-### Main Menu
-![image](https://github.com/user-attachments/assets/f7786833-f45b-41e7-89f1-128063e16731)
+## Level Builder Basics
 
-### Generate
-![image](https://github.com/user-attachments/assets/278f3a1c-abc4-469a-b57b-4a91df183120)
+
+### Creating a new map
+When starting the level builder, you will be presented with the [main menu](#lb-menu-main). Press 1. `New Map` to create a new level. You will be asked to set the initial map size. This must be in the format `<width>,<height>`. Let's set this as `250,100`. _Don't worry, this can be changed later._
+
+![image](https://github.com/user-attachments/assets/cedeebd4-4821-4320-934c-8197f8860dbe)
+
+Once you've created your map, press `CTRL + S` to save it. Choose/Create an empty directory and save the file as `level.dat`.
+<details>
+<summary>Example</summary>
+
+![image](https://github.com/user-attachments/assets/956d8a1d-08f4-4bb5-974d-2c26d327874e)
+</details>
+
+### Painting tiles
 
 ## Unit Properties
 TODO
