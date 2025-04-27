@@ -77,7 +77,7 @@ The enemy thus won't see the player entering its hut before being brutally murde
 
 We can fix this using Koponen Engine™'s properties feature.
 Properties are flags that can be targeted to all units of a specific type in a given cell.
-In this example, we will be targeting all units of the type enemy and setting their `direction` flag to `true`.
+In this example, we will be targeting all units of the type `enemy` and setting their `direction` flag to `true`.
 This flips the enemy so that it's facing the door instead.
 
 To set the property, we must first locate the origin cell of our enemy. For most tiles, items and entities the origin cell is located at the bottom-left cell of their bounding box, although doors are a notable exception with them using the topmost tile instead.
