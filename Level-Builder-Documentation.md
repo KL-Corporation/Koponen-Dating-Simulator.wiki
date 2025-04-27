@@ -12,12 +12,13 @@
 
 # Editor Features
 ### Resizing The Map
-You can resize the map by pressing `R` and setting the new position. The map is extended/truncated towards bottom-right. \
+You can resize the map by pressing `R` and setting the new position. The map is extended/truncated towards the bottom-right. \
 If you want to resize towards the top-left, use the `insert` and `purge` [commands](#console) instead.
 
 # Console
-Here is a list of all the commands supported by the level builder console.
+Some level builder functionality must be ran through the console. To open the console, press `T`.
 
+Here is a list of all the commands supported by the level builder console:
 | Command           | Description |
 | ----------------- | ----------- |
 | `add`             | Add rows/columns to the bottom/right edge of the map. |
