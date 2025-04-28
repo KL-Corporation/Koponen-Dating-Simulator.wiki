@@ -166,6 +166,8 @@ Here are all of the mission ids that can be used in levelprop (list might not be
 | `campaign_legacy1`   | Campaign legacy level 1 (level 15) missions (many bring item tasks for Koponen) |
 | `story_1`, `story_2`, ... | Story mode missions. These are very likely not useful as they are hyper specific to the KDS story. |
 
+There is currently no way to chain many missions together without writing a [custom implementation](https://github.com/KL-Corporation/Koponen-Dating-Simulator/blob/732758d2301ee6a7c4d6bacce2a1ba7c5deaddbb/KDS/Gamemode.py#L63). If you would like to see this implemented, please go and upvote [this issue](https://github.com/KL-Corporation/Koponen-Dating-Simulator/issues/124), and comment what kind of additional presets you would like to see implemented as well.
+
 ## CampaignProp (optional)
 TODO
 
