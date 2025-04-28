@@ -10,6 +10,9 @@ TODO
 # Custom Teleports
 TODO
 
+# Overriding Default Tiles
+TODO
+
 # Limitations
 TODO (cannot handle interactivity, etc.)
 
