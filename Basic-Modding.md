@@ -132,9 +132,11 @@ Are you ready to save your work? You can do so by pressing `CTRL + S`. When savi
 
 
 ### Doors & Keys
+Keys are a great way to improve a level's pacing. You can use locked doors to direct the player to another location in search of the key. Locked doors also force the player to explore the map more, making them feel larger and increasing playtime. You must always remember to give the player the key at some point of the level, so they can advance it further.
+
 You might have already noticed that our [example map](#example-map)'s door has some red dashes at the side of it. This means that the door requires a red key. There are four types of doors in KDS: red, green, blue and brown. The first three require their corresponding-coloured key to be opened while the last one can be opened without any key unless it's locked using [unit properties](#other-properties).
 
-As you can see, there isn't a way for the player to enter the building. We can fix this by either giving them the red key or switching out the door to one which doesn't need a key to begin with.
+As you can see, there isn't a way for the player to enter the building we have on our example map. We can fix this by either giving them the red key or switching out the door to one which doesn't need a key to begin with.
 
 <details>
 <summary>Giving The Key</summary>
@@ -157,6 +159,11 @@ Press `E` to go to the material menu. Locate the tile `Door (Key: None)`. You ca
 
 The player is now able to open the door without a key!
 </details>
+
+
+> [!NOTE]
+> Locked doors without a key can frustrate players, as the level's objective might not be clear.
+> Therefore, if you want to lock a door permanently, consider locking the brown door with [unit properties](#other-properties) instead.
 
 ### Ambiance
 TODO
