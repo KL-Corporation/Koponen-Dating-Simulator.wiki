@@ -132,9 +132,31 @@ Are you ready to save your work? You can do so by pressing `CTRL + S`. When savi
 
 
 ### Doors & Keys
-You might have already noticed that our example map's door has some red dashes at the side of it. This means that the door requires a red key. There are four types of doors in KDS: red, green, blue and brown. The first three require their corresponding-coloured key to be opened while the last one can be opened without any key unless it's locked using [unit properties](#other-properties).
+You might have already noticed that our [example map](#example-map)'s door has some red dashes at the side of it. This means that the door requires a red key. There are four types of doors in KDS: red, green, blue and brown. The first three require their corresponding-coloured key to be opened while the last one can be opened without any key unless it's locked using [unit properties](#other-properties).
 
-TODO
+As you can see, there isn't a way for the player to enter the building. We can fix this by either giving them the red key or switching out the door to one which doesn't need a key to begin with.
+
+<details>
+<summary>Giving The Key</summary>
+
+Press `E` to go to the material menu. Scroll down to the items section and locate the red key. Place the red key to a location where it is accessible to the player:
+
+| ![image](https://github.com/user-attachments/assets/dca22e46-6fb0-4960-845d-edc1dbdd8a5c) | ![image](https://github.com/user-attachments/assets/01b21c41-9561-470f-be1f-2f86817980b5) |
+| -- | -- |
+
+The player is now able to open the door after they've picked up the key laying on the ground!
+</details>
+
+<details>
+<summary>Changing The Door</summary>
+
+Press `E` to go to the material menu. Locate the tile `Door (Key: None)`. You can identify this door from the brown dashes on the side of it. Replace the red dashed door with the brown dashed door:
+
+| ![image](https://github.com/user-attachments/assets/81606f32-8914-49d6-bd73-cf1666b8229f) | ![image](https://github.com/user-attachments/assets/4c224f6c-219e-4408-9e5b-5d5b3ba9f46b) |
+| -- | -- |
+
+The player is now able to open the door without a key!
+</details>
 
 ### Ambiance
 TODO
