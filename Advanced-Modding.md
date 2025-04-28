@@ -10,7 +10,7 @@ TODO
 # Custom Teleports
 TODO
 
-# Overriding Default Tiles
+# Overriding Existing Textures
 TODO
 
 # Limitations
