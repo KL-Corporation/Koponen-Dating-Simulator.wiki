@@ -11,7 +11,7 @@ TODO
 TODO
 
 # Limitations
-TODO (custom tiles, etc.)
+TODO (cannot handle interactivity, etc.)
 
 # Custom Built-in Maps
 You can add built-in maps to KDS by placing your map files inside the `Assets/Maps/Campaign` directory. The directory name should be in the format `map<index>` with the index formatted to exactly two numbers, i.e. `map07`. You must modify the `Assets/GameData.kdf` file to match the changes you've made to the built-in maps. Under the GameData's `Campaign` section there are two variables:
