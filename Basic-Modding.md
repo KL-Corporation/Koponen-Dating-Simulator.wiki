@@ -280,8 +280,8 @@ Now you can follow the documentation below to adjust the LevelProp file to your 
 ### Player Position
 TODO
 
-#### Koponen Position
-Koponen's position can be modified the same way as the player, just remember to enable Koponen first.
+### Koponen Position
+Koponen's position can be modified the same way as [the player](#player-position), just remember to enable Koponen first.
 
 ### Time Bonus
 TODO
