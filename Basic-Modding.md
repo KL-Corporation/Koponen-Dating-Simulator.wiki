@@ -199,13 +199,13 @@ Open up the [LevelBuilder's main menu](https://github.com/KL-Corporation/Koponen
 
 | Question                       | Format            | Description |
 | ------------------------------ | ------            | ----------- |
-| **Player Start Position**      | `<x>,<y>`         | The position this player will initially spawn. The player will also respawn here if no respawn anchors were activated. You can leave this as default and [adjust it later](#adjusting-your-levelprop). |
+| **Player Start Position**      | `<x>,<y>`         | The position this player will initially spawn. The player will also respawn here if no respawn anchors were activated. You can leave this as default and [adjust it later](#player-position). |
 | **Koponen Enabled**            | `true` or `false` | Whether to spawn a Koponen in the level. `false` recommended. <br /> _Spawning Koponen is pretty useless in custom maps, as they miss the ability to modify Koponen's behaviour apart from `lscript`_ |
-| **Koponen Start Position**      | `<x>,<y>`         | The position Koponen will initially spawn. Koponen will stay at this position or move away depending on its LevelProp settings. You can leave this as default and [adjust it later](#adjusting-your-levelprop). |
+| **Koponen Start Position**      | `<x>,<y>`         | The position Koponen will initially spawn. Koponen will stay at this position or move away depending on its LevelProp settings. You can leave this as default and [adjust it later](#koponen-position). |
 | **Darkness Enabled**           | `true` or `false` | Whether to tint the screen to be darker. Lights and glowing particle effects will only be visible when this is set to `true`. |
 | **Darkness Strength**          | `<strength>`      | A value from 0 to 255. The higher the value, the darker the screen. In levels with `strength >= 128`, lighting starts to play a huge role, and the level might be unplayable without proper lighting. |
 | **Player Light**               | `true` or `false` | Whether to show a glowing halo around the player. `true` recommended, although `false` can be used on levels where darkness is a key element of level design. |
-| **Time Bonus Range**           | `<a>,<b>`         | The level's time bonus range in seconds. The entire time bonus of 500 points will be given to the player if the time taken to complete the level `t` was `t <= a`. The time bonus will be 0 if `t >= b`. For `t` values in between `a` and `b`, the time bonus is interpolated from 500 to 0. The values are constrained so that: `b > a` and `a, b >= 0`. If you don't know the average time it will take to complete your level, you can use `1,2` temporarily to test your map first and [adjust it again later](#adjusting-your-levelprop). |
+| **Time Bonus Range**           | `<a>,<b>`         | The level's time bonus range in seconds. The entire time bonus of 500 points will be given to the player if the time taken to complete the level `t` was `t <= a`. The time bonus will be 0 if `t >= b`. For `t` values in between `a` and `b`, the time bonus is interpolated from 500 to 0. The values are constrained so that: `b > a` and `a, b >= 0`. If you don't know the average time it will take to complete your level, you can use `1,2` temporarily to test your map first and [adjust it again later](#time-bonus). |
 
 Once you've answered all of the questions, you'll be prompted to save your answers as a LevelProp file. Save this file to the same directory your `level.dat` file is located.
 
@@ -275,16 +275,19 @@ Copy this template and save it as `levelprop.kdf` to the same directory your `le
 ```
 </details>
 
-### Adjusting Your LevelProp
+Now you can follow the documentation below to adjust the LevelProp file to your liking!
+
+### Player Position
 TODO
 
-#### Player Position
+#### Koponen Position
+Koponen's position can be modified the same way as the player, just remember to enable Koponen first.
+
+### Time Bonus
 TODO
 
-#### 
-
-### Mission IDs
-Determines what missions to use. We recommend leaving this empty, as by default `default` is used. Even though there are no limitations on what mission ids you can use, we strongly recommend on sticking to `default` or `preset_killEnemies` when making a campaign level.
+### Missions ID
+Determines what missions to use. We recommend leaving this empty, as by default `default` is used. Even though there are no limitations on what mission ids you can use, we strongly recommend on sticking to `default` or `preset_killEnemies` when making a campaign level, as the rest are purpose-built for KDS and contain a lot of Koponen dialogue.
 
 Here are all of the mission ids that can be used in levelprop (list might not be exhaustive):
 | Mission ID           | Description                                                                     |
