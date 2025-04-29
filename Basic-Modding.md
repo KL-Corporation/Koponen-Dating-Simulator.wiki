@@ -80,7 +80,7 @@ Properties are flags that can be targeted to all units of a specific type in a g
 In this example, we will be targeting all units of the type `enemy` and setting their `direction` flag to `true`.
 This flips the enemy so that it's facing the door instead.
 
-To set the property, we must first locate the origin cell of our enemy. For most tiles, items and entities the origin cell is located at the bottom-left cell of their bounding box, although doors are a notable exception with them using the topmost tile instead.
+To set the property, we must first locate the origin cell of our enemy. For most tiles, items and entities, the origin cell is located at the bottom-left cell of their bounding box, although doors are a notable exception with them using the topmost tile instead.
 
 > [!TIP]
 > If you're unsure where a unit's origin tile is located, you can try by picking the current unit using middle mouse button. \
@@ -177,18 +177,119 @@ You might want to test your map during development. To do this, you must import 
 # Bundling Your Mod for Publishing
 
 ## Level Builder files
-TODO
+When designing your level, the level builder has already created the files `level.dat`, which contains your level's layout, and an optional `properties.kdf` if you decide to use the [unit properties](#unit-properties) feature.
+
+<details>
+<summary>Example</summary>
+
+![image](https://github.com/user-attachments/assets/82f1f128-44bd-45a6-b850-eedb120ff355)
+</details>
+
+The map can't still be played though, as we are still missing crucial metadata KDS needs to actually run the level. Continue to [LevelProp](#levelprop) to learn more.
 
 ## LevelProp
+The `levelprop.kdf` file, usually referred to as the LevelProp, is the only other required file in addition to `level.dat` that is needed to make a given level playable inside KDS. This file controls the behaviours and ambiance of a given level.
+
+You can create the LevelProp by using the level builder's assisted LevelProp generation tool, or copy the template below, and edit one manually instead.
+
+<details>
+<summary><b>Assisted LevelProp generation</b></summary>
+
+Open up the [LevelBuilder's main menu](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki/Level-Builder-Documentation#main-menu) and navigate to 4. `Generate` and then i. `levelprop.kdf`. You will then be prompted to fill some basic info about your level. Each of the questions are documented below:
+
+| Question                       | Format            | Description |
+| ------------------------------ | ------            | ----------- |
+| **Player Start Position**      | `<x> <y>`         | The position this player will initially spawn. The player will also respawn here if no respawn anchors were activated. You can leave this as default and [adjust it later](#adjusting-your-levelprop). |
+| **Koponen Enabled**            | `true` or `false` | Whether to spawn a Koponen in the level. `false` recommended. <br /> _Spawning Koponen is pretty useless in custom maps, as they miss the ability to modify Koponen's behaviour apart from `lscript`_ |
+| **Koponen Start Position**      | `<x> <y>`         | The position Koponen will initially spawn. Koponen will stay at this position or move away depending on its LevelProp settings. You can leave this as default and [adjust it later](#adjusting-your-levelprop). |
+| **Darkness Enabled**           | `true` or `false` | Whether to tint the screen to be darker. Lights and glowing particle effects will only be visible when this is set to `true`. |
+| **Darkness Strength**          | `<strength>`      | A value from 0 to 255. The higher the value, the darker the screen. In levels with `strength >= 128`, lighting starts to play a huge role, and the level might be unplayable without proper lighting. |
+| **Player Light**               | `true` or `false` | Whether to show a glowing halo around the player. `true` recommended, although `false` can be used on levels where darkness is a key element of level design. |
+| **Time Bonus Range**           | `<a>,<b>`         | The level's time bonus range in seconds. The entire time bonus of 500 points will be given to the player if the time taken to complete the level `t` was `t <= a`. The time bonus will be 0 if `t >= b`. For `t` values in between `a` and `b`, the time bonus is interpolated from 500 to 0. The values are constrained so that: `b > a` and `a, b >= 0`. If you don't know the average time it will take to complete your level, you can use `1,2` temporarily to test your map first and [adjust it again later](#adjusting-your-levelprop). |
+
+Once you've answered all of the questions, you'll be prompted to save your answers as a LevelProp file. Save this file to the same directory your `level.dat` file is located.
+
+<details>
+<summary>Example</summary>
+
+![image](https://github.com/user-attachments/assets/912a50fe-1ea5-47da-8b64-e658e9e35a95)
+</details>
+
+</details>
+
+<details>
+<summary><b>LevelProp template</b></summary>
+
+Copy this template and save it as `levelprop.kdf` to the same directory your `level.dat` is located. You can adjust it manually using the documentation provided [here](#adjusting-your-levelprop).
+```json
+{
+    "Data": {
+        "TimeBonus": {
+            "start": 1,
+            "end": 2
+        },
+        "infiniteAmmo": false,
+        "missionsId": "default"
+    },
+    "Entities": {
+        "Koponen": {
+            "enabled": false,
+            "forceIdle": false,
+            "forceTalk": false,
+            "listeners": [],
+            "lscript": [],
+            "startPos": [
+                0,
+                0
+            ],
+            "startWithTalk": false,
+            "talk": false
+        },
+        "Player": {
+            "Inventory": {},
+            "keys": [],
+            "spawnInverted": false,
+            "startPos": [
+                100,
+                100
+            ],
+            "walletBalance": 0
+        }
+    },
+    "Rendering": {
+        "AmbientLight": {
+            "enabled": false,
+            "tint": [
+                0,
+                0,
+                0
+            ]
+        },
+        "Darkness": {
+            "enabled": false,
+            "playerLight": false,
+            "strength": 0
+        }
+    }
+}
+```
+</details>
+
+### Adjusting Your LevelProp
 TODO
 
+#### Player Position
+TODO
+
+#### 
+
 ### Mission IDs
-Determines what missions to use. We recommend leaving this empty, as by default `preset_default` is used. Even though there are no limitations on what mission ids you can use, we strongly recommend on sticking to `preset_default` or `preset_killEnemies` when making a campaign level.
+Determines what missions to use. We recommend leaving this empty, as by default `default` is used. Even though there are no limitations on what mission ids you can use, we strongly recommend on sticking to `default` or `preset_killEnemies` when making a campaign level.
 
 Here are all of the mission ids that can be used in levelprop (list might not be exhaustive):
 | Mission ID           | Description                                                                     |
 | -------------------- | ------------------------                                                        |
-| `preset_default`     | Creates a mission to reach the level exit.                                      |
+| `default`            | Creates a mission to reach the level exit.                                      |
 | `preset_killEnemies` | Creates a mission to kill all of the enemies in the level.                      |
 | `preset_tutorial`    | The default tutorial (walk, use inventory, drop iPuhelin)                       |
 | `campaign_tutorial`  | Campaign level 1 missions (preset tutorial with locked door and red key)        |
