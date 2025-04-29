@@ -302,7 +302,10 @@ There is currently no way to chain many missions together without writing a [cus
 TODO
 
 ## Level Music (optional)
-TODO
+You can include an optional music file to be played on loop while the player plays your level. This can be either in `OGG Vorbis` or `OPUS` audio format. We recommend `OPUS` due to its better compression, higher sound quality and lower latency. `MP3` is not supported due to pygame/SDL limitations.
+
+If you decide to use `OPUS`, save your music file as `music.opus` in your map directory. If you use `OGG Vorbis`, save your music file as `music.ogg` instead. Note that the audio has to be encoded into the chosen format and changing the extension will not work or might break things.
+
 If you're also targeting older versions of KDS that did not support the `music.opus` format, you can include both formats in your map directory. KDS will pick `.opus` if both formats are available.
 
 ## Preview Image (optional)
