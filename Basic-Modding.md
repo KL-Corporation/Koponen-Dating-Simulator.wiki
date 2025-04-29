@@ -199,9 +199,9 @@ Open up the [LevelBuilder's main menu](https://github.com/KL-Corporation/Koponen
 
 | Question                       | Format            | Description |
 | ------------------------------ | ------            | ----------- |
-| **Player Start Position**      | `<x> <y>`         | The position this player will initially spawn. The player will also respawn here if no respawn anchors were activated. You can leave this as default and [adjust it later](#adjusting-your-levelprop). |
+| **Player Start Position**      | `<x>,<y>`         | The position this player will initially spawn. The player will also respawn here if no respawn anchors were activated. You can leave this as default and [adjust it later](#adjusting-your-levelprop). |
 | **Koponen Enabled**            | `true` or `false` | Whether to spawn a Koponen in the level. `false` recommended. <br /> _Spawning Koponen is pretty useless in custom maps, as they miss the ability to modify Koponen's behaviour apart from `lscript`_ |
-| **Koponen Start Position**      | `<x> <y>`         | The position Koponen will initially spawn. Koponen will stay at this position or move away depending on its LevelProp settings. You can leave this as default and [adjust it later](#adjusting-your-levelprop). |
+| **Koponen Start Position**      | `<x>,<y>`         | The position Koponen will initially spawn. Koponen will stay at this position or move away depending on its LevelProp settings. You can leave this as default and [adjust it later](#adjusting-your-levelprop). |
 | **Darkness Enabled**           | `true` or `false` | Whether to tint the screen to be darker. Lights and glowing particle effects will only be visible when this is set to `true`. |
 | **Darkness Strength**          | `<strength>`      | A value from 0 to 255. The higher the value, the darker the screen. In levels with `strength >= 128`, lighting starts to play a huge role, and the level might be unplayable without proper lighting. |
 | **Player Light**               | `true` or `false` | Whether to show a glowing halo around the player. `true` recommended, although `false` can be used on levels where darkness is a key element of level design. |
