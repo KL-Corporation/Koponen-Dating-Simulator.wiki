@@ -15,6 +15,10 @@
 You can resize the map by pressing `R` and setting the new size. The map is either extended towards or truncated from the bottom-right. \
 If you want to resize towards the top-left, use the `insert` and `purge` [commands](#console) instead.
 
+> [!WARNING]
+> As the map gets truncated, tile data from the right columns and bottom rows are discarded. \
+> Remember to always verify the map's integrity after resizing, and roll back using `CTRL + Z` if necessary.
+
 # Console
 Some level builder functionality must be ran through the console. To open the console, press `T`.
 
