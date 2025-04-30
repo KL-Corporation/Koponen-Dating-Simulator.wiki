@@ -118,24 +118,27 @@ TODO
 
 |         Tile         |     Property     |        Format        |     Description     |
 | -------------------- | ---------------- | -------------------- | ------------------- |
+| _Generic_            | `checkCollision` | `true` or `false`    | Set as `false` to ignore collisions on collidable tiles. <br /> Set as `true` to force collisions on non-collidable tiles instead. |
 | Door                 | `force_locked`   | `true` or `false`    | Set as `true` to not allow the player to open the door. |
 | Level Ender Door     | `interactable`   | `true` or `false`    | Set as `false` to not allow the player to open the door. |
 | Door (front)         | `locked`         | `true` or `false`    | Set as `true` to not allow the player to open the door. |
 | Tent                 | `disableSleep`   | `true` or `false`    | Disable the tent's sleeping feature to use it as a decorative object instead. |
 
+|     Teleport         |     Property     |        Format        |     Description     |
+| -------------------- | ---------------- | -------------------- | ------------------- |
+| _Generic_            | `interactable`   | `true` or `false`    | Set as `false` to disable teleporting. <br /> Disabled teleport behaviour differs based on the teleport's type. Doors usually play a locked sound effect for example. |
+
 |       Item           |     Property     |        Format        |     Description     |
 | -------------------- | ---------------- | -------------------- | ------------------- |
 | Walkie Talkie        | `clip`           | `<string>`           | Provide a path to an audio file to play when the walkie talkie is picked up. |
 |                      | `clipVolume`     | `<float>`            | Provide a value from 0 to 1 to adjust the volume of `clip`. |
-| Wallet               | `balance`        | `<float>`            | Set an amount of money to be added for the player when the wallet is picked up. You can use the decimal point to add cents as well (i.e. 12,50), although there might be internal rounding errors. |
+| Wallet               | `balance`        | `<float>`            | Set an amount of money to be added for the player when the wallet is picked up. You can use the decimal point to add cents as well (i.e. `12,50`), although floating point rounding errors can occur when this is converted by KDS. |
 
-|     Teleport         |     Property     |        Format        |     Description     |
+|        Enemy         |     Property     |        Format        |     Description     |
 | -------------------- | ---------------- | -------------------- | ------------------- |
-| Door Teleport        | `interactable`   | `true` or `false`   | Set as `false` to not allow the player to open the door. |
-| Large Door Teleport  | `interactable`   |
-| Elevator Teleport    | `interactable`   |
-| Hotel Door Teleport  | `interactable`   |
-| Door Teleport Side   | `interactable`   |
+| _Generic_            | `direction`      | `true` or `false`    | Set as `true` to make the enemy initially face towards the left instead of right. |
+|                      | `allowJump`      | `true` or `false`    | Set as `false` to forbid the enemy from climbing one-tile-high edges. |
+|                      | `sleep`          | `true` or `false`    | Set as `false` to make the enemy start to roam the level immediately. |
 </details>
 
 Since there are so many possible properties, there is no way of listing them all. Above are the most commonly used properties, you can find the rest [here](https://github.com/KL-Corporation/Koponen-Dating-Simulator/blob/4bb7a68b4d0a15a01b3b55cecb59480259bd1549/KoponenDatingSimulator.py#L847).
