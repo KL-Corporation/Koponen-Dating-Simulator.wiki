@@ -339,11 +339,23 @@ If you're also targeting older versions of KDS that did not support the `music.o
 ## Preview Image (optional)
 You can include an optional preview image that will be displayed as the campaign menu's background. The image must be exactly either `1200x800` or `600x400` an in the `PNG` image format. Save this image in your map directory as `preview.png`.
 
+> [!NOTE]
+> If the chosen image size is `600x400`, KDS will automatically scale it to `1200x800` when loading your level. \
+> Other image sizes, other than the two mentioned, will not render correctly.
+
 <details>
 <summary>How to screenshot your level as a preview</summary>
 
-The recommended method to making preview images is using KDS's built-in screenshot tool.
+The recommended method to making preview images is using KDS's built-in screenshot tool. Follow the steps below to capture your level preview.
 
-TODO
+| Step | Preview |
+| ---- | ------- |
+| Open up your level and find the place or moment you want to capture. | ![image](https://github.com/user-attachments/assets/be0e7b98-b78a-426f-a8dd-18b14f96f390) |
+| Press `F1` to hide the UI. | ![image](https://github.com/user-attachments/assets/54d37edb-9c9f-4360-9f73-60253320fec4) | 
+| Press `F12` to capture a screenshot. <br /><br /> _You can do an action (like shoot) simultaneously, to make your preview more interesting._ | ![image](https://github.com/user-attachments/assets/016e771d-9a9b-48a6-a873-2b918abb231a)
+| Navigate to `%AppData%/KL Corporation/Koponen Dating Simulator/screenshots` and pick the screenshot you want to use as your preview. | ![image](https://github.com/user-attachments/assets/730495f2-89f5-48a9-b5c8-65b17ccb58f9) |
+| Copy this file to your map directory and name it as `preview.png` | ![image](https://github.com/user-attachments/assets/3c2940b3-ba6b-49c7-9595-ad425138c4ff) ![image](https://github.com/user-attachments/assets/a9bc2304-6e0c-4c24-b9c5-89a643e00cc9) |
+| You now have your very own level preview! | ![image](https://github.com/user-attachments/assets/a4d7bc94-25ce-440f-a28e-770f3f3ac354) |
+
 </details>
 
