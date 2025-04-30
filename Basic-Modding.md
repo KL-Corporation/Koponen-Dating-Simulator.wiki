@@ -350,12 +350,12 @@ The recommended method to making preview images is using KDS's built-in screensh
 
 | Step | Preview |
 | ---- | ------- |
-| Open up your level and find the place or moment you want to capture. | ![image](https://github.com/user-attachments/assets/be0e7b98-b78a-426f-a8dd-18b14f96f390) |
-| Press `F1` to hide the UI. | ![image](https://github.com/user-attachments/assets/54d37edb-9c9f-4360-9f73-60253320fec4) | 
-| Press `F12` to capture a screenshot. <br /><br /> _You can do an action (like shoot) simultaneously, to make your preview more interesting._ | ![image](https://github.com/user-attachments/assets/016e771d-9a9b-48a6-a873-2b918abb231a)
+| Open up your level and find the place or moment you want to capture. | ![image](https://github.com/user-attachments/assets/e6408f08-01a1-4105-9807-0329fedc2476) |
+| Press `F1` to hide the UI. | ![image](https://github.com/user-attachments/assets/beb134fb-78f3-4086-9282-8c11a37e4d65) | 
+| Press `F12` to capture a screenshot. <br /><br /> _You can do an action (like shoot) simultaneously, to make your preview more interesting._ | ![image](https://github.com/user-attachments/assets/e2ccd6b4-64a8-429c-9525-7ac6b8db920f) |
 | Navigate to `%AppData%/KL Corporation/Koponen Dating Simulator/screenshots` and pick the screenshot you want to use as your preview. | ![image](https://github.com/user-attachments/assets/730495f2-89f5-48a9-b5c8-65b17ccb58f9) |
 | Copy this file to your map directory and name it as `preview.png` | ![image](https://github.com/user-attachments/assets/3c2940b3-ba6b-49c7-9595-ad425138c4ff) ![image](https://github.com/user-attachments/assets/a9bc2304-6e0c-4c24-b9c5-89a643e00cc9) |
-| You now have your very own level preview! | ![image](https://github.com/user-attachments/assets/a4d7bc94-25ce-440f-a28e-770f3f3ac354) |
+| You now have your very own level preview! | ![image](https://github.com/user-attachments/assets/3965e7e5-a18c-40d5-92c2-81c1211f172c) |
 
 </details>
 
