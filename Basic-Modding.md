@@ -113,7 +113,32 @@ Now our enemy is facing the door; ready to plant a mag full of rounds into the p
 TODO
 
 ### Other Properties
-TODO
+<details>
+<summary><b>Commonly Used Properties</b></summary>
+
+|         Tile         |     Property     |        Format        |     Description     |
+| -------------------- | ---------------- | -------------------- | ------------------- |
+| Door                 | `force_locked`   | `true` or `false`    | Set as `true` to not allow the player to open the door. |
+| Level Ender Door     | `interactable`   | `true` or `false`    | Set as `false` to not allow the player to open the door. |
+| Door (front)         | `locked`         | `true` or `false`    | Set as `true` to not allow the player to open the door. |
+| Tent                 | `disableSleep`   | `true` or `false`    | Disable the tent's sleeping feature to use it as a decorative object instead. |
+
+|       Item           |     Property     |        Format        |     Description     |
+| -------------------- | ---------------- | -------------------- | ------------------- |
+| Walkie Talkie        | `clip`           | `<string>`           | Provide a path to an audio file to play when the walkie talkie is picked up. |
+|                      | `clipVolume`     | `<float>`            | Provide a value from 0 to 1 to adjust the volume of `clip`. |
+| Wallet               | `balance`        | `<float>`            | Set an amount of money to be added for the player when the wallet is picked up. You can use the decimal point to add cents as well (i.e. 12,50), although there might be internal rounding errors. |
+
+|     Teleport         |     Property     |        Format        |     Description     |
+| -------------------- | ---------------- | -------------------- | ------------------- |
+| Door Teleport        | `interactable`   | `true` or `false`   | Set as `false` to not allow the player to open the door. |
+| Large Door Teleport  | `interactable`   |
+| Elevator Teleport    | `interactable`   |
+| Hotel Door Teleport  | `interactable`   |
+| Door Teleport Side   | `interactable`   |
+</details>
+
+Since there are so many possible properties, there is no way of listing them all. Above are the most commonly used properties, you can find the rest [here](https://github.com/KL-Corporation/Koponen-Dating-Simulator/blob/4bb7a68b4d0a15a01b3b55cecb59480259bd1549/KoponenDatingSimulator.py#L847).
 
 ### Saving Properties
 Are you ready to save your work? You can do so by pressing `CTRL + S`. When saving properties for the first time, the level builder will ask you to create a properties file. Press `Yes`, this will create a `properties.kdf` file in the same directory your `level.dat` is located. All of the unit property data will be written to this file from now on.
@@ -312,4 +337,13 @@ If you decide to use `OPUS`, save your music file as `music.opus` in your map di
 If you're also targeting older versions of KDS that did not support the `music.opus` format, you can include both formats in your map directory. KDS will pick `.opus` if both formats are available.
 
 ## Preview Image (optional)
+You can include an optional preview image that will be displayed as the campaign menu's background. The image must be exactly either `1200x800` or `600x400` an in the `PNG` image format. Save this image in your map directory as `preview.png`.
+
+<details>
+<summary>How to screenshot your level as a preview</summary>
+
+The recommended method to making preview images is using KDS's built-in screenshot tool.
+
 TODO
+</details>
+
