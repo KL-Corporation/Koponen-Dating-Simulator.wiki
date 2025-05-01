@@ -330,7 +330,28 @@ Here are all of the mission ids that can be used in levelprop (list might not be
 There is currently no way to chain many missions together without writing a [custom implementation](https://github.com/KL-Corporation/Koponen-Dating-Simulator/blob/732758d2301ee6a7c4d6bacce2a1ba7c5deaddbb/KDS/Gamemode.py#L63). If you would like to see this implemented, please go and upvote [this issue](https://github.com/KL-Corporation/Koponen-Dating-Simulator/issues/124), and comment what kind of additional presets you would like to see implemented as well.
 
 ## CampaignProp (optional)
-TODO
+The `campaignprop.json` file contains a campaign levels metadata, like its name and ID. The name is displayed on the campaign level selection menu, while the ID is used to record player stats. Because the `campaignprop.json` file's layout changes depends on its inputs, one must be generated through the level builder. The steps are documented below.
+
+<details>
+<summary><b>Assisted CampaignProp generation</b></summary>
+
+Open up the [LevelBuilder's main menu](https://github.com/KL-Corporation/Koponen-Dating-Simulator/wiki/Level-Builder-Documentation#main-menu) and navigate to 4. `Generate` and then ii. `campaignprop.kdf`. You will then be prompted to fill some basic info about your level. Each of the questions are documented below:
+
+| Question                       | Format            | Description |
+| ------------------------------ | ------            | ----------- |
+| **Level Name**                 | `<name>`          | The name of your level in any format and casing you wish, although beware of the maximum character limit. |
+| **High Score Enabled**         | `true` or `false` | Whether any stats like high scores, fastest runs, total deaths, etc. are recorded for the level. If you choose to enable high scores, a unique GUID will be generated for your level. **DO NOT EDIT THIS GUID MANUALLY!!** If you wish to change your level GUID (to reset all stats for example), generate a new unique GUID (UUID version 4) [here](https://www.uuidgenerator.net/version4) instead. |
+
+Once you've answered all of the questions, you'll be prompted to save your answers as a CampaignProp file. Save this file to the same directory your `level.dat` file is located.
+
+<details>
+<summary>Example</summary>
+
+![image](https://github.com/user-attachments/assets/33575ff2-1c7a-4d60-9d1a-faa7a733c124)
+</details>
+
+</details>
+</details>
 
 ## Level Music (optional)
 You can include an optional music file to be played on loop while the player plays your level. This can be either in `OGG Vorbis` or `OPUS` audio format. We recommend `OPUS` due to its better compression, higher sound quality and lower latency. `MP3` is not supported due to pygame/SDL limitations.
