@@ -312,7 +312,7 @@ TODO
 Koponen's position can be modified the same way as [the player](#player-position), just remember to enable Koponen first.
 
 ### Time Bonus
-Choosing the correct time bonus range is difficult, even we haven't nailed it quite down perfectly yet. There are still tips you can apply to set a more reasonable time bonus for your level.
+Choosing the correct time bonus range is difficult, even we haven't nailed it quite perfectly down yet. There are still tips you can apply to set a more reasonable time bonus for your level.
 
 To get an approximate feeling on how long it takes to finish your level, play your level a couple of times. Try to finish the level as fast as possible and very slowly, like how a normal player would play. It's usually nice to give the player a bit of leeway on getting the highest time bonus – I like to personally double the fastest run and round it to a nice value.
 
