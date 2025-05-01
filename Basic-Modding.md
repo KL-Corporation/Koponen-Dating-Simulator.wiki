@@ -312,7 +312,13 @@ TODO
 Koponen's position can be modified the same way as [the player](#player-position), just remember to enable Koponen first.
 
 ### Time Bonus
-TODO
+Choosing the correct time bonus range is difficult, even we haven't nailed it quite down perfectly yet. There are still tips you can apply to set a more reasonable time bonus for your level.
+
+To get an approximate feeling on how long it takes to finish your level, play your level a couple of times. Try to finish the level as fast as possible and very slowly, like how a normal player would play. It's usually nice to give the player a bit of leeway on getting the highest time bonus – I like to personally double the fastest run and round it to a nice value.
+
+Even though you played your level slowly, you'll still vastly underestimate the time it will take for a given player to finish your level on the first try. Thus, I like to usually quadruple the slower time to guesstimate a more reasonable finishing time, although you can also get away with only tripling on shorter levels. All things considered, it's better to overestimate the value rather than underestimating it, since it feels nicer as a player to get at least some points as the time bonus instead of a big, round 0.
+
+To apply these tips to the first level. My fastest run was 32 seconds and slow time was around a minute. We can double and round the fastest round to get 60 as the minimum time. The level is quite short so the highest time taken won't be affected that much, thus I think we can probably just triple the slow time instead of the quadrupling, so around 3 minutes (180 seconds) might be fine. We then set the time bonus as `start: 60` and `end: 180`.
 
 ### Missions ID
 Determines what missions to use. We recommend leaving this empty, as by default `default` is used. Even though there are no limitations on what mission ids you can use, we strongly recommend on sticking to `default` or `preset_killEnemies` when making a campaign level, as the rest are purpose-built for KDS and contain a lot of Koponen dialogue.
