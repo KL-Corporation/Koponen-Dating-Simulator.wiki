@@ -248,7 +248,7 @@ Once you've answered all of the questions, you'll be prompted to save your answe
 <details>
 <summary><b>LevelProp template</b></summary>
 
-Copy this template and save it as `levelprop.kdf` to the same directory your `level.dat` is located. You can adjust it manually using the documentation provided [here](#adjusting-your-levelprop).
+Copy this template and save it as `levelprop.kdf` to the same directory your `level.dat` is located. You can adjust it manually using the documentation below.
 ```json
 {
     "Data": {
