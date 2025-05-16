@@ -123,6 +123,10 @@ TODO
 | Level Ender Door     | `interactable`   | `true` or `false`    | Set as `false` to not allow the player to open the door. |
 | Door (front)         | `locked`         | `true` or `false`    | Set as `true` to not allow the player to open the door. |
 | Tent                 | `disableSleep`   | `true` or `false`    | Disable the tent's sleeping feature to use it as a decorative object instead. |
+| Jungle Cannon        | `interactable`   | `true` or `false`    | Set as `false` to use the cannon as a purely decorative object instead. |
+|                      | `startAngle`     | `<int>`              | The angle the cannon will be pointing at by default. Defaults to 45 degrees. |
+|                      | `endAngle`       | `<int>`              | The angle the cannon will target when shooting. Defaults to 135 degrees. |
+|                      | `shootVelocity`  | `<int>`              | The velocity at which the player will be shot out of the cannon. |
 
 |     Teleport         |     Property     |        Format        |     Description     |
 | -------------------- | ---------------- | -------------------- | ------------------- |
