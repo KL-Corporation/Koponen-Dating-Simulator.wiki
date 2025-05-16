@@ -128,11 +128,13 @@ TODO
 | -------------------- | ---------------- | -------------------- | ------------------- |
 | _Generic_            | `interactable`   | `true` or `false`    | Set as `false` to disable teleporting. <br /> Disabled teleport behaviour differs based on the teleport's type. Doors usually play a locked sound effect for example. |
 
-|       Item           |     Property     |        Format        |     Description     |
-| -------------------- | ---------------- | -------------------- | ------------------- |
-| Walkie Talkie        | `clip`           | `<string>`           | Provide a path to an audio file to play when the walkie talkie is picked up. |
-|                      | `clipVolume`     | `<float>`            | Provide a value from 0 to 1 to adjust the volume of `clip`. |
-| Wallet               | `balance`        | `<float>`            | Set an amount of money to be added for the player when the wallet is picked up. You can use the decimal point to add cents as well (i.e. `12,50`), although floating point rounding errors can occur when this is converted by KDS. |
+|       Item           |      Property       |        Format        |     Description     |
+| -------------------- | ------------------- | -------------------- | ------------------- |
+| Walkie Talkie        | `clip`              | `<string>`           | Provide a path to an audio file to play when the walkie talkie is picked up. |
+|                      | `clipVolume`        | `<float>`            | Provide a value from 0 to 1 to adjust the volume of `clip`. |
+| Wallet               | `balance`           | `<float>`            | Set an amount of money to be added for the player when the wallet is picked up. You can use the decimal point to add cents as well (i.e. `12,50`), although floating point rounding errors can occur when this is converted by KDS. |
+| Lappi Sytytyspalat   | `igniteTiles`       | `true` or `false`    | Set as `false` to not allow the player to light any tiles on fire by using this sytytyspalat. |
+|                      | `requireZoneWithId` | `<string>`           | Provide a zone name to limit sytytyspalat usage to this specific zone only. |
 
 |        Enemy         |     Property     |        Format        |     Description     |
 | -------------------- | ---------------- | -------------------- | ------------------- |
