@@ -342,7 +342,7 @@ Here are all of the mission ids that can be used in levelprop (list might not be
 There is currently no way to chain many missions together without writing a [custom implementation](https://github.com/KL-Corporation/Koponen-Dating-Simulator/blob/732758d2301ee6a7c4d6bacce2a1ba7c5deaddbb/KDS/Gamemode.py#L63). If you would like to see this implemented, please go and upvote [this issue](https://github.com/KL-Corporation/Koponen-Dating-Simulator/issues/124), and comment what kind of additional presets you would like to see implemented as well.
 
 ## CampaignProp (optional)
-The `campaignprop.json` file contains a campaign levels metadata, like its name and ID. The name is displayed on the campaign level selection menu, while the ID is used to record player stats. Because the `campaignprop.json` file's layout changes depends on its inputs, one must be generated through the level builder. The steps are documented below.
+The `campaignprop.json` file contains a campaign levels metadata, like its name and ID. The name is displayed on the campaign level selection menu, while the ID is used to record player stats. Because the `campaignprop.json` file's layout changes depending on its inputs, one must be generated through the level builder. The steps are documented below.
 
 <details>
 <summary><b>Assisted CampaignProp generation</b></summary>
